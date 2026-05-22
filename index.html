@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>シンプルお小遣い帳</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>お小遣い帳</h1>
+            <div class="balance-container">
+                <span class="label">現在の残高:</span>
+                <span id="balance">¥0</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="item-name" placeholder="何に使った？ (例: カフェ)">
+                <input type="number" id="item-amount" placeholder="金額 (円)">
+            </div>
+            
+            <div class="button-group">
+                <button id="add-income" class="btn-income">収入 (+)</button>
+                <button id="add-expense" class="btn-expense">支出 (-)</button>
+            </div>
+
+            <section class="history">
+                <h2>履歴</h2>
+                <ul id="history-list">
+                    <!-- ここに履歴が追加されます -->
+                </ul>
+                <button id="clear-data" class="btn-clear">データを全削除</button>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
